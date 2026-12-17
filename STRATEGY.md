@@ -6,3 +6,5 @@
 - Put safety first: room/fabric misting as the default, diluted patch test before skin contact, and clear storage warnings.
 - Describe the scent journey briefly at the end so readers know what to expect before making it.
 - Ship a deterministic, dependency-free Node program that validates the character gate and writes the entry as UTF-8.
+
+Validation: output length checked against the gate before writing.
